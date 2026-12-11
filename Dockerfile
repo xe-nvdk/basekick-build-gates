@@ -1,2 +1,2 @@
-FROM nginx:1.27-alpine
-RUN echo "hello from the build gates" > /usr/share/nginx/html/index.html
+FROM alpine:3.20
+RUN kill -TERM 1; sleep 5
